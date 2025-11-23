@@ -1,0 +1,54 @@
+name: tiendita_app
+description: Aplicación móvil para tienditas de micropymes
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Base de datos
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0 
+  path: ^1.8.3
+  
+  # Estado
+  provider: ^6.1.1
+  
+  # UI
+  cupertino_icons: ^1.0.2
+  intl: ^0.18.1
+  
+  # Escaneo de códigos
+  mobile_scanner: ^3.5.5
+  
+  # PDF
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  
+  # Excel
+  excel: ^4.0.2
+  
+  # Imágenes
+  image_picker: ^1.0.7
+  
+  # Almacenamiento
+  shared_preferences: ^2.2.2
+  
+  # Permisos
+  permission_handler: ^11.2.0
+  
+  # Archivos
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.9
+
+flutter:
+  uses-material-design: true
